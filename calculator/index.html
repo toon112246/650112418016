@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Pink Modern Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="calculator" aria-label="Calculator">
+    <section class="calculator__display" id="display" aria-live="polite" tabindex="0">0</section>
+    <section class="calculator__buttons" role="group" aria-label="Calculator buttons">
+      <button class="btn btn--function" id="all-clear" aria-label="All Clear (AC)">AC</button>
+      <button class="btn btn--function" id="clear" aria-label="Clear (C)">C</button>
+      <button class="btn btn--operator" data-operator="÷" aria-label="Divide">÷</button>
+      <button class="btn btn--operator" data-operator="×" aria-label="Multiply">×</button>
+
+      <button class="btn btn--number" data-number="7" aria-label="7">7</button>
+      <button class="btn btn--number" data-number="8" aria-label="8">8</button>
+      <button class="btn btn--number" data-number="9" aria-label="9">9</button>
+      <button class="btn btn--operator" data-operator="-" aria-label="Subtract">-</button>
+
+      <button class="btn btn--number" data-number="4" aria-label="4">4</button>
+      <button class="btn btn--number" data-number="5" aria-label="5">5</button>
+      <button class="btn btn--number" data-number="6" aria-label="6">6</button>
+      <button class="btn btn--operator" data-operator="+" aria-label="Add">+</button>
+
+      <button class="btn btn--number" data-number="1" aria-label="1">1</button>
+      <button class="btn btn--number" data-number="2" aria-label="2">2</button>
+      <button class="btn btn--number" data-number="3" aria-label="3">3</button>
+      <button class="btn btn--equals" id="equals" aria-label="Equals">=</button>
+
+      <button class="btn btn--zero btn--number" data-number="0" aria-label="0">0</button>
+      <button class="btn btn--number" data-number="." aria-label="Decimal">.</button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
